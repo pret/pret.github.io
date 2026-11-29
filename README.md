@@ -4,10 +4,6 @@ pret[^1] is a collective of passionate fans attempting to reverse-engineer and c
 
 You can reach out to us mainly through the Discord [pret](https://discord.gg/d5dubZ3) server[^2], but we also have IRC presence at [libera#pret](https://web.libera.chat/?#pret).
 
-[^1]: Officially, the name "pret" does not have any meaning, has never been an acronym, and is always spelled in lowercase. When it became necessary to choose an umbrella term for the original IRC channel (called `#skeetendo` up to circa 2014), the Dutch and Afrikaans [*pret*](https://en.wiktionary.org/wiki/pret) or the French [*prêt*](https://en.wiktionary.org/wiki/prêt) and the name of the aforementioned Pokémon GB/GBC reverse engineering tools repository served as sources of inspiration for catchy alternatives to more goal-oriented proposals such as `#pokedisasm` and `#pokeasm`. This predates the centralization of that repository along with pokered and pokecrystal in a Git forge and the subsequent GitHub organization later adopted the same name [as of October 3, 2015](https://protocrystal.neocities.org/timeline#2015-10-03).
-
-[^2]: You may come across an invite link for the old server, which is abandoned and no longer actively monitored.
-
 ## Disassembly and decompilation projects
 
 The following list covers projects with a dedicated channel in the Discord server and under the domain of the GitHub organization or in direct collaboration with third-party efforts. The projects for which pret has ownership cannot be [transferred](https://docs.github.com/repositories/creating-and-managing-repositories/transferring-a-repository) without explicit approval. Furthermore, the projects are unlicensed, not [clean-room](https://en.wikipedia.org/wiki/Clean-room_design), and provided as is.
@@ -62,3 +58,9 @@ Refer to the respective project for any applicable licensing information.
 * [**DS disassembly tools**](https://github.com/pret/ds_disassembly_tools)
 * [**Pokémon GB/GBC reverse engineering tools**](https://github.com/pret/pokemon-reverse-engineering-tools)
 * [**Metrowerks ARM compiler port for Linux**](https://github.com/mid-kid/metroskrew) (Discord #metroskrew)
+
+## Footnotes
+
+[^1]: Officially, the name "pret" does not have any meaning, has never been an acronym, and is always spelled in lowercase. When it became necessary to choose an umbrella term for the original IRC channel (called `#skeetendo` up to circa 2014), the Dutch and Afrikaans [*pret*](https://en.wiktionary.org/wiki/pret) or the French [*prêt*](https://en.wiktionary.org/wiki/prêt) and the name of the aforementioned Pokémon GB/GBC reverse engineering tools repository served as sources of inspiration for catchy alternatives to more goal-oriented proposals such as `#pokedisasm` and `#pokeasm`. This predates the centralization of that repository along with pokered and pokecrystal in a Git forge and the subsequent GitHub organization later adopted the same name [as of October 3, 2015](https://protocrystal.neocities.org/timeline#2015-10-03).
+
+[^2]: You may come across an invite link for the old server, which is abandoned and no longer actively monitored.
